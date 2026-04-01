@@ -7,6 +7,7 @@ from src.preprocess import scale_data
 from prometheus_client import start_http_server, Gauge
 import joblib
 import time
+import os
 
 accuracy_metric = Gauge('model_accuracy', 'Model accuracy')
 
