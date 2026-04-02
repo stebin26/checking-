@@ -42,3 +42,4 @@ if __name__ == "__main__":
     if os.getenv("CI") != "true":
         while True:
             time.sleep(5)
+

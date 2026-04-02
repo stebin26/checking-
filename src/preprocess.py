@@ -1,7 +1,8 @@
 from sklearn.preprocessing import StandardScaler
 
-def scale_data(X_train, X_test):
+
+def scale_data(X_train,X_test):
     scaler = StandardScaler()
     X_train = scaler.fit_transform(X_train)
-    X_test = scaler.transform(X_test)
-    return X_train, X_test
+    X_test = scaler.fit_transform(X_test)
+    return X_train,X_test

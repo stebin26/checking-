@@ -1,8 +1,8 @@
 stages:
-  train:
+ train:
     cmd: python -m src.train
     deps:
-      - src/train.py
-      - src/preprocess.py
+     - src/train.py
+     - src/preprocess.py
     outs:
-      - model.pkl
+     - model.pkl
